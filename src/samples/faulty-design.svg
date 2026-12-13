@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A deliberately broken file that triggers most rules. No physical units on purpose. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <title>Faulty design</title>
+  <text id="label" x="4" y="6" font-size="2">Sample A</text>
+  <g fill="none" stroke="#1e293b" stroke-width="0.5" stroke-linecap="round">
+    <path id="thin-strand" d="M12 9 H22" stroke-width="0.2"/>
+    <path id="fused-a" d="M12 12 H26"/>
+    <path id="fused-b" d="M12 12.6 H26"/>
+    <polyline id="zigzag" points="12,27 14,31 16,27 18,31 20,27 22,31"/>
+    <path id="cross-a" d="M26 27 L30 31"/>
+    <path id="cross-b" d="M26 31 L30 27"/>
+    <path id="near-wall" d="M3.6 20 V24"/>
+    <path id="broken" d="M28 26 L31 26 L31 x 28"/>
+  </g>
+  <g fill="#0f766e">
+    <polygon id="bowtie" points="9,16 15,22 15,16 9,22"/>
+    <path id="open-region" d="M19 16 L27 16 L27 22 L21 23"/>
+    <circle id="outside" cx="35" cy="30" r="3"/>
+    <circle id="dot" cx="30" cy="20" r="0.12"/>
+  </g>
+  <rect id="invisible" x="28" y="8" width="4" height="4" fill="none"/>
+</svg>
